@@ -1,0 +1,26 @@
+{
+  "name": "api-load-tester",
+  "version": "1.0.0",
+  "description": "Reusable HTTP API load testing CLI powered by k6",
+  "main": "src/cli.js",
+  "bin": {
+    "api-load-test": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "load-testing",
+    "performance-testing",
+    "api",
+    "k6",
+    "benchmark"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^14.0.0",
+    "express": "^5.2.1"
+  }
+}
